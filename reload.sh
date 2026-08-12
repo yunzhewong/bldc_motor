@@ -1,3 +1,3 @@
 echo "r" > /dev/ttyACM0 && \
 sleep 2 && \
-./load.sh
+./load.sh $1

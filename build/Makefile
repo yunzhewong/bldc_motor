@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/yunzhewong/Software/acorn/pico
+CMAKE_SOURCE_DIR = /home/yunzhewong/Software/bldc_motor
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/yunzhewong/Software/acorn/pico/build
+CMAKE_BINARY_DIR = /home/yunzhewong/Software/bldc_motor/build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/yunzhewong/Software/acorn/pico/build/CMakeFiles /home/yunzhewong/Software/acorn/pico/build//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/yunzhewong/Software/bldc_motor/build/CMakeFiles /home/yunzhewong/Software/bldc_motor/build//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/yunzhewong/Software/acorn/pico/build/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/yunzhewong/Software/bldc_motor/build/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -117,17 +117,17 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named acorn
+# Target rules for targets named bldc_motor
 
 # Build rule for target.
-acorn: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 acorn
-.PHONY : acorn
+bldc_motor: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 bldc_motor
+.PHONY : bldc_motor
 
 # fast build rule for target.
-acorn/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/build
-.PHONY : acorn/fast
+bldc_motor/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/build
+.PHONY : bldc_motor/fast
 
 #=============================================================================
 # Target rules for targets named bs2_default
@@ -212,7 +212,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.o: home/yunzhewon
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.c.i
@@ -220,7 +220,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.i: home/yunzhewon
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.c.s
@@ -228,7 +228,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.s: home/yunzhewon
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.c.s
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.o: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.o
@@ -236,7 +236,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.o: home/y
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i
@@ -244,7 +244,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.i: home/y
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.s
@@ -252,7 +252,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.s: home/y
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/audio/audio_device.c.s
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.o: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.o
@@ -260,7 +260,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.o: home/yunzh
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i
@@ -268,7 +268,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.i: home/yunzh
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.s
@@ -276,7 +276,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.s: home/yunzh
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/cdc/cdc_device.c.s
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.o: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.o
@@ -284,7 +284,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.o: home/yunzh
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i
@@ -292,7 +292,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.i: home/yunzh
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.s
@@ -300,7 +300,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.s: home/yunzh
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_device.c.s
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.o: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o
@@ -308,7 +308,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.o: home/yu
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i
@@ -316,7 +316,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.i: home/yu
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.s
@@ -324,7 +324,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.s: home/yu
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/dfu/dfu_rt_device.c.s
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.o: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.o
@@ -332,7 +332,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.o: home/yunzh
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i
@@ -340,7 +340,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.i: home/yunzh
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.s
@@ -348,7 +348,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.s: home/yunzh
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/hid/hid_device.c.s
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.o: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.o
@@ -356,7 +356,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.o: home/yun
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i
@@ -364,7 +364,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.i: home/yun
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.s
@@ -372,7 +372,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.s: home/yun
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/midi/midi_device.c.s
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.o: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.o
@@ -380,7 +380,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.o: home/yunzh
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i
@@ -388,7 +388,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.i: home/yunzh
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.s
@@ -396,7 +396,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.s: home/yunzh
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/msc/msc_device.c.s
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.o: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.o
@@ -404,7 +404,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.o: home
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i
@@ -412,7 +412,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.i: home
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.s
@@ -420,7 +420,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.s: home
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ecm_rndis_device.c.s
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.o: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.o
@@ -428,7 +428,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.o: home/yunzh
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i
@@ -436,7 +436,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.i: home/yunzh
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.s
@@ -444,7 +444,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.s: home/yunzh
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/net/ncm_device.c.s
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.o: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.o
@@ -452,7 +452,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.o: home
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i
@@ -460,7 +460,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.i: home
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.s
@@ -468,7 +468,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.s: home
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/usbtmc/usbtmc_device.c.s
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.o: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.o
@@ -476,7 +476,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.o: home
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i
@@ -484,7 +484,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.i: home
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.s
@@ -492,7 +492,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.s: home
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/vendor/vendor_device.c.s
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.o: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.o
@@ -500,7 +500,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.o: home/y
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i
@@ -508,7 +508,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.i: home/y
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.s
@@ -516,7 +516,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.s: home/y
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/class/video/video_device.c.s
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.o: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o
@@ -524,7 +524,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.o: home/yunzhewon
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i
@@ -532,7 +532,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.i: home/yunzhewon
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.s
@@ -540,7 +540,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.s: home/yunzhewon
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/common/tusb_fifo.c.s
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.o: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.o
@@ -548,7 +548,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.o: home/yunzhewong/pic
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i
@@ -556,7 +556,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.i: home/yunzhewong/pic
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.s
@@ -564,7 +564,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.s: home/yunzhewong/pic
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd.c.s
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.o: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.o
@@ -572,7 +572,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.o: home/yunzhe
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i
@@ -580,7 +580,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.i: home/yunzhe
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.s
@@ -588,7 +588,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.s: home/yunzhe
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/device/usbd_control.c.s
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.o: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.o
@@ -596,7 +596,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i
@@ -604,7 +604,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.s
@@ -612,7 +612,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/dcd_rp2040.c.s
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.o: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o
@@ -620,7 +620,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i
@@ -628,7 +628,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.s
@@ -636,7 +636,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/portable/raspberrypi/rp2040/rp2040_usb.c.s
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.o: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.c.o
@@ -644,7 +644,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.o: home/yunzhewong/pico/pico-
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.c.o
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.i: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.c.i
@@ -652,7 +652,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.i: home/yunzhewong/pico/pico-
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.c.i
 
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.s: home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.c.s
@@ -660,7 +660,7 @@ home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.s: home/yunzhewong/pico/pico-
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/lib/tinyusb/src/tusb.c.s
 
 home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.o: home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.c.o
@@ -668,7 +668,7 @@ home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.o: home/yunzhewong
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.c.o
 
 home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.i: home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.c.i
@@ -676,7 +676,7 @@ home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.i: home/yunzhewong
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.c.i
 
 home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.s: home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.c.s
@@ -684,7 +684,7 @@ home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.s: home/yunzhewong
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/hardware_claim/claim.c.s
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.o: home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.c.o
@@ -692,7 +692,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.o: home/yunz
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.c.o
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.i: home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.c.i
@@ -700,7 +700,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.i: home/yunz
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.c.i
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.s: home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.c.s
@@ -708,7 +708,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.s: home/yunz
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_sync/critical_section.c.s
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.o: home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.c.o
@@ -716,7 +716,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.o: home/yunzhewong/
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.c.o
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.i: home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.c.i
@@ -724,7 +724,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.i: home/yunzhewong/
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.c.i
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.s: home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.c.s
@@ -732,7 +732,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.s: home/yunzhewong/
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_sync/lock_core.c.s
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.o: home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.c.o
@@ -740,7 +740,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.o: home/yunzhewong/pico
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.c.o
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.i: home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.c.i
@@ -748,7 +748,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.i: home/yunzhewong/pico
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.c.i
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.s: home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.c.s
@@ -756,7 +756,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.s: home/yunzhewong/pico
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_sync/mutex.c.s
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.o: home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.c.o
@@ -764,7 +764,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.o: home/yunzhewong/pico/p
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.c.o
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.i: home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.c.i
@@ -772,7 +772,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.i: home/yunzhewong/pico/p
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.c.i
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.s: home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.c.s
@@ -780,7 +780,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.s: home/yunzhewong/pico/p
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_sync/sem.c.s
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.o: home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.c.o
@@ -788,7 +788,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.o: home/yunzhewong/pico/
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.c.o
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.i: home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.c.i
@@ -796,7 +796,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.i: home/yunzhewong/pico/
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.c.i
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.s: home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.c.s
@@ -804,7 +804,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.s: home/yunzhewong/pico/
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_time/time.c.s
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.o: home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.c.o
@@ -812,7 +812,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.o: home/yunzhe
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.c.o
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.i: home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.c.i
@@ -820,7 +820,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.i: home/yunzhe
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.c.i
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.s: home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.c.s
@@ -828,7 +828,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.s: home/yunzhe
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_time/timeout_helper.c.s
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.o: home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.c.o
@@ -836,7 +836,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.o: home/yunzhewong/p
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.c.o
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.i: home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.c.i
@@ -844,7 +844,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.i: home/yunzhewong/p
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.c.i
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.s: home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.c.s
@@ -852,7 +852,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.s: home/yunzhewong/p
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_util/datetime.c.s
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.o: home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.c.o
@@ -860,7 +860,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.o: home/yunzhewong/pico
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.c.o
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.i: home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.c.i
@@ -868,7 +868,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.i: home/yunzhewong/pico
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.c.i
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.s: home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.c.s
@@ -876,7 +876,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.s: home/yunzhewong/pico
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_util/pheap.c.s
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.o: home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.c.o
@@ -884,7 +884,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.o: home/yunzhewong/pico
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.c.o
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.i: home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.c.i
@@ -892,7 +892,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.i: home/yunzhewong/pico
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.c.i
 
 home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.s: home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.c.s
@@ -900,7 +900,7 @@ home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.s: home/yunzhewong/pico
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/common/pico_util/queue.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.o: home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.c.o
@@ -908,7 +908,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.o: home/yunzhewo
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.i: home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.c.i
@@ -916,7 +916,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.i: home/yunzhewo
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.s: home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.c.s
@@ -924,7 +924,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.s: home/yunzhewo
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
@@ -932,7 +932,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.o: home/yunzhewong
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.c.i
@@ -940,7 +940,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.i: home/yunzhewong
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.c.s
@@ -948,7 +948,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.s: home/yunzhewong
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/adc.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
@@ -956,7 +956,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.o: hom
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.i
@@ -964,7 +964,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.i: hom
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.s
@@ -972,7 +972,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.s: hom
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_boot_lock/boot_lock.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
@@ -980,7 +980,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.o: home/yunz
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.i
@@ -988,7 +988,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.i: home/yunz
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.s
@@ -996,7 +996,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.s: home/yunz
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_clocks/clocks.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_divider/divider.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_divider/divider.S.o
@@ -1004,7 +1004,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_divider/divider.o: home/yu
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_divider/divider.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_divider/divider.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_divider/divider.S.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_divider/divider.S.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.o
@@ -1012,7 +1012,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.o: home/yunzhewong
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.i
@@ -1020,7 +1020,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.i: home/yunzhewong
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.s
@@ -1028,7 +1028,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.s: home/yunzhewong
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/dma.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.o
@@ -1036,7 +1036,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.o: home/yunzhe
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.i
@@ -1044,7 +1044,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.i: home/yunzhe
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.s
@@ -1052,7 +1052,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.s: home/yunzhe
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_flash/flash.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
@@ -1060,7 +1060,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.o: home/yunzhewo
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.i
@@ -1068,7 +1068,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.i: home/yunzhewo
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.s
@@ -1076,7 +1076,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.s: home/yunzhewo
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/gpio.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
@@ -1084,7 +1084,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.o: home/yunzhewong
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.i
@@ -1092,7 +1092,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.i: home/yunzhewong
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.s
@@ -1100,7 +1100,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.s: home/yunzhewong
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o
@@ -1108,7 +1108,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.o: h
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/irq_handler_chain.S.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
@@ -1116,7 +1116,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.o: home/yunzhewong
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.i
@@ -1124,7 +1124,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.i: home/yunzhewong
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.s
@@ -1132,7 +1132,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.s: home/yunzhewong
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pll/pll.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
@@ -1140,7 +1140,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.o: home/yunzhewo
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.i
@@ -1148,7 +1148,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.i: home/yunzhewo
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.s
@@ -1156,7 +1156,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.s: home/yunzhewo
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/sync.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
@@ -1164,7 +1164,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_l
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.i
@@ -1172,7 +1172,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_l
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.s
@@ -1180,7 +1180,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_l
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/sync_spin_lock.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
@@ -1188,7 +1188,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.o: home/yunzhe
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.i
@@ -1196,7 +1196,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.i: home/yunzhe
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.s
@@ -1204,7 +1204,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.s: home/yunzhe
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_ticks/ticks.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
@@ -1212,7 +1212,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.o: home/yunzhe
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.i
@@ -1220,7 +1220,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.i: home/yunzhe
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.s
@@ -1228,7 +1228,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.s: home/yunzhe
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_timer/timer.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
@@ -1236,7 +1236,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.o: home/yunzhewo
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.i
@@ -1244,7 +1244,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.i: home/yunzhewo
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.s
@@ -1252,7 +1252,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.s: home/yunzhewo
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/uart.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o
@@ -1260,7 +1260,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.o: home/yunzhewo
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.i
@@ -1268,7 +1268,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.i: home/yunzhewo
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.s
@@ -1276,7 +1276,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.s: home/yunzhewo
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_vreg/vreg.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o
@@ -1284,7 +1284,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.o: home/
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.i
@@ -1292,7 +1292,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.i: home/
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.s
@@ -1300,7 +1300,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.s: home/
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/watchdog.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o
@@ -1308,7 +1308,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.o: hom
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.i
@@ -1316,7 +1316,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.i: hom
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.s
@@ -1324,7 +1324,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.s: hom
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/xip_cache.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
@@ -1332,7 +1332,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.o: home/yunzhewo
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.i
@@ -1340,7 +1340,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.i: home/yunzhewo
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.s
@@ -1348,7 +1348,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.s: home/yunzhewo
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xosc/xosc.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o
@@ -1356,7 +1356,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.o: home/yunzhewo
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.i
@@ -1364,7 +1364,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.i: home/yunzhewo
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.s
@@ -1372,7 +1372,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.s: home/yunzhewo
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_atomic/atomic.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o
@@ -1380,7 +1380,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.o: home/
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bit_ops/bit_ops_aeabi.S.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
@@ -1388,7 +1388,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.o: home/yunzhe
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.i
@@ -1396,7 +1396,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.i: home/yunzhe
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.s
@@ -1404,7 +1404,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.s: home/yunzhe
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
@@ -1412,7 +1412,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.o: home/y
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.i
@@ -1420,7 +1420,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.i: home/y
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.s
@@ -1428,7 +1428,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.s: home/y
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_bootrom/bootrom_lock.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
@@ -1436,7 +1436,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interfac
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.i
@@ -1444,7 +1444,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interfac
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.s
@@ -1452,7 +1452,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interfac
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_clib_interface/newlib_interface.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
@@ -1460,7 +1460,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.o: home/yunzhewong/p
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_crt0/crt0.S.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o
@@ -1468,7 +1468,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.o: home
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.i
@@ -1476,7 +1476,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.i: home
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.s
@@ -1484,7 +1484,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.s: home
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_cxx_options/new_delete.cpp.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_divider/divider_hardware.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o
@@ -1492,7 +1492,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_divider/divider_hardware.o: ho
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_divider/divider_hardware.S.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o
@@ -1500,7 +1500,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.o: 
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_aeabi_rp2040.S.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o
@@ -1508,7 +1508,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.i
@@ -1516,7 +1516,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.s
@@ -1524,7 +1524,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_init_rom_rp2040.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o
@@ -1532,7 +1532,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.o: home/yun
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.i
@@ -1540,7 +1540,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.i: home/yun
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.s
@@ -1548,7 +1548,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.s: home/yun
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_math.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o
@@ -1556,7 +1556,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp20
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_double/double_v1_rom_shim_rp2040.S.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.o
@@ -1564,7 +1564,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumerat
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i
@@ -1572,7 +1572,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumerat
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.s
@@ -1580,7 +1580,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumerat
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_fix/rp2040_usb_device_enumeration/rp2040_usb_device_enumeration.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.o
@@ -1588,7 +1588,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.o: home/yunzhewong
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.i
@@ -1596,7 +1596,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.i: home/yunzhewong
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.s
@@ -1604,7 +1604,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.s: home/yunzhewong
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_flash/flash.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o
@@ -1612,7 +1612,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.o: ho
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_aeabi_rp2040.S.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o
@@ -1620,7 +1620,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.o:
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.i
@@ -1628,7 +1628,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.i:
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.s
@@ -1636,7 +1636,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.s:
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_init_rom_rp2040.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.o
@@ -1644,7 +1644,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.o: home/yunzh
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.i
@@ -1652,7 +1652,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.i: home/yunzh
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.s
@@ -1660,7 +1660,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.s: home/yunzh
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_math.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o
@@ -1668,7 +1668,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_float/float_v1_rom_shim_rp2040.S.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o
@@ -1676,7 +1676,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_int64_ops/pico_int64_ops_aeabi.S.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o
@@ -1684,7 +1684,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.o: home/yunzhewo
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.i
@@ -1692,7 +1692,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.i: home/yunzhewo
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.s
@@ -1700,7 +1700,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.s: home/yunzhewo
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_malloc/malloc.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o
@@ -1708,7 +1708,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.o: home/
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_mem_ops/mem_ops_aeabi.S.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.o
@@ -1716,7 +1716,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.o: home
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.i
@@ -1724,7 +1724,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.i: home
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.s
@@ -1732,7 +1732,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.s: home
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_common/common.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
@@ -1740,7 +1740,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.o: home/y
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.i
@@ -1748,7 +1748,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.i: home/y
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.s
@@ -1756,7 +1756,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.s: home/y
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_platform_panic/panic.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.o
@@ -1764,7 +1764,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.o: home/yunzhewo
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.i
@@ -1772,7 +1772,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.i: home/yunzhewo
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.s
@@ -1780,7 +1780,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.s: home/yunzhewo
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/printf.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
@@ -1788,7 +1788,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.o: home/yunzhe
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.i
@@ -1796,7 +1796,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.i: home/yunzhe
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.s
@@ -1804,7 +1804,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.s: home/yunzhe
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime/runtime.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
@@ -1812,7 +1812,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.o: h
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.i
@@ -1820,7 +1820,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.i: h
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.s
@@ -1828,7 +1828,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.s: h
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
@@ -1836,7 +1836,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_cloc
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.i
@@ -1844,7 +1844,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_cloc
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.s
@@ -1852,7 +1852,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_cloc
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_clocks.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o
@@ -1860,7 +1860,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stac
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.i
@@ -1868,7 +1868,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stac
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.s
@@ -1876,7 +1876,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stac
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_runtime_init/runtime_init_stack_guard.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
@@ -1884,7 +1884,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.i
@@ -1892,7 +1892,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.s
@@ -1900,7 +1900,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_standard_binary_info/standard_binary_info.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
@@ -1908,7 +1908,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.o: home/yunzhewong
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.i
@@ -1916,7 +1916,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.i: home/yunzhewong
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.s
@@ -1924,7 +1924,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.s: home/yunzhewong
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio/stdio.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
@@ -1932,7 +1932,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.o: home/
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.i
@@ -1940,7 +1940,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.i: home/
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.s
@@ -1948,7 +1948,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.s: home/
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/stdio_uart.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o
@@ -1956,7 +1956,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.o: home/yunzhewo
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.i
@@ -1964,7 +1964,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.i: home/yunzhewo
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.s
@@ -1972,7 +1972,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.s: home/yunzhewo
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdlib/stdlib.c.s
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.o: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o
@@ -1980,7 +1980,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.o: home/yu
 
 # target to build an object file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.o
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.i: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.i
@@ -1988,7 +1988,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.i: home/yu
 
 # target to preprocess a source file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.i
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.i
 
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.s: home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.s
@@ -1996,7 +1996,7 @@ home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.s: home/yu
 
 # target to generate assembly for a file
 home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.s
 .PHONY : home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_unique_id/unique_id.c.s
 
 src/main.o: src/main.cpp.o
@@ -2004,7 +2004,7 @@ src/main.o: src/main.cpp.o
 
 # target to build an object file
 src/main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/src/main.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/src/main.cpp.o
 .PHONY : src/main.cpp.o
 
 src/main.i: src/main.cpp.i
@@ -2012,7 +2012,7 @@ src/main.i: src/main.cpp.i
 
 # target to preprocess a source file
 src/main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/src/main.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/src/main.cpp.i
 .PHONY : src/main.cpp.i
 
 src/main.s: src/main.cpp.s
@@ -2020,7 +2020,7 @@ src/main.s: src/main.cpp.s
 
 # target to generate assembly for a file
 src/main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/src/main.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/src/main.cpp.s
 .PHONY : src/main.cpp.s
 
 src/usb.o: src/usb.cpp.o
@@ -2028,7 +2028,7 @@ src/usb.o: src/usb.cpp.o
 
 # target to build an object file
 src/usb.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/src/usb.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/src/usb.cpp.o
 .PHONY : src/usb.cpp.o
 
 src/usb.i: src/usb.cpp.i
@@ -2036,7 +2036,7 @@ src/usb.i: src/usb.cpp.i
 
 # target to preprocess a source file
 src/usb.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/src/usb.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/src/usb.cpp.i
 .PHONY : src/usb.cpp.i
 
 src/usb.s: src/usb.cpp.s
@@ -2044,7 +2044,7 @@ src/usb.s: src/usb.cpp.s
 
 # target to generate assembly for a file
 src/usb.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/src/usb.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/src/usb.cpp.s
 .PHONY : src/usb.cpp.s
 
 src/usb_descriptors.o: src/usb_descriptors.c.o
@@ -2052,7 +2052,7 @@ src/usb_descriptors.o: src/usb_descriptors.c.o
 
 # target to build an object file
 src/usb_descriptors.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/src/usb_descriptors.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/src/usb_descriptors.c.o
 .PHONY : src/usb_descriptors.c.o
 
 src/usb_descriptors.i: src/usb_descriptors.c.i
@@ -2060,7 +2060,7 @@ src/usb_descriptors.i: src/usb_descriptors.c.i
 
 # target to preprocess a source file
 src/usb_descriptors.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/src/usb_descriptors.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/src/usb_descriptors.c.i
 .PHONY : src/usb_descriptors.c.i
 
 src/usb_descriptors.s: src/usb_descriptors.c.s
@@ -2068,7 +2068,7 @@ src/usb_descriptors.s: src/usb_descriptors.c.s
 
 # target to generate assembly for a file
 src/usb_descriptors.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/acorn.dir/build.make CMakeFiles/acorn.dir/src/usb_descriptors.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/bldc_motor.dir/build.make CMakeFiles/bldc_motor.dir/src/usb_descriptors.c.s
 .PHONY : src/usb_descriptors.c.s
 
 # Help Target
@@ -2083,7 +2083,7 @@ help:
 	@echo "... cyw43_driver_picow_cyw43_bus_pio_spi_pio_h"
 	@echo "... pico_status_led_ws2812_pio_h"
 	@echo "... pioasmBuild"
-	@echo "... acorn"
+	@echo "... bldc_motor"
 	@echo "... bs2_default"
 	@echo "... bs2_default_library"
 	@echo "... home/yunzhewong/pico/pico-sdk/lib/tinyusb/hw/bsp/rp2040/family.o"

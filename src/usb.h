@@ -3,8 +3,6 @@
 #include <cstdarg>
 #include <cstdint>
 
-#include "rust_enums.h"
-
 #define USB_BUFFER_SIZE 256
 
 class USBConnection {

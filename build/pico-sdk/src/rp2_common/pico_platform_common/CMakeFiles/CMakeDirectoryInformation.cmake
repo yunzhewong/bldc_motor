@@ -3,7 +3,7 @@
 
 # Relative path conversion top directories.
 set(CMAKE_RELATIVE_PATH_TOP_SOURCE "/home/yunzhewong/pico/pico-sdk")
-set(CMAKE_RELATIVE_PATH_TOP_BINARY "/home/yunzhewong/Software/acorn/pico/build")
+set(CMAKE_RELATIVE_PATH_TOP_BINARY "/home/yunzhewong/Software/bldc_motor/build")
 
 # Force unix paths in dependencies.
 set(CMAKE_FORCE_UNIX_PATHS 1)

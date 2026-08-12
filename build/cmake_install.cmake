@@ -1,4 +1,4 @@
-# Install script for directory: /home/yunzhewong/Software/acorn/pico
+# Install script for directory: /home/yunzhewong/Software/bldc_motor
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -39,7 +39,7 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
-  include("/home/yunzhewong/Software/acorn/pico/build/pico-sdk/cmake_install.cmake")
+  include("/home/yunzhewong/Software/bldc_motor/build/pico-sdk/cmake_install.cmake")
 
 endif()
 
@@ -51,5 +51,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/yunzhewong/Software/acorn/pico/build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/yunzhewong/Software/bldc_motor/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

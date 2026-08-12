@@ -5,18 +5,18 @@ cmake_minimum_required(VERSION 3.5)
 
 file(MAKE_DIRECTORY
   "/home/yunzhewong/pico/pico-sdk/tools/pioasm"
-  "/home/yunzhewong/Software/acorn/pico/build/pioasm"
-  "/home/yunzhewong/Software/acorn/pico/build/pioasm-install"
-  "/home/yunzhewong/Software/acorn/pico/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/tmp"
-  "/home/yunzhewong/Software/acorn/pico/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp"
-  "/home/yunzhewong/Software/acorn/pico/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src"
-  "/home/yunzhewong/Software/acorn/pico/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp"
+  "/home/yunzhewong/Software/bldc_motor/build/pioasm"
+  "/home/yunzhewong/Software/bldc_motor/build/pioasm-install"
+  "/home/yunzhewong/Software/bldc_motor/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/tmp"
+  "/home/yunzhewong/Software/bldc_motor/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp"
+  "/home/yunzhewong/Software/bldc_motor/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src"
+  "/home/yunzhewong/Software/bldc_motor/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp"
 )
 
 set(configSubDirs )
 foreach(subDir IN LISTS configSubDirs)
-    file(MAKE_DIRECTORY "/home/yunzhewong/Software/acorn/pico/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp/${subDir}")
+    file(MAKE_DIRECTORY "/home/yunzhewong/Software/bldc_motor/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp/${subDir}")
 endforeach()
 if(cfgdir)
-  file(MAKE_DIRECTORY "/home/yunzhewong/Software/acorn/pico/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp${cfgdir}") # cfgdir has leading slash
+  file(MAKE_DIRECTORY "/home/yunzhewong/Software/bldc_motor/build/pico-sdk/src/rp2_common/pico_cyw43_driver/pioasm/src/pioasmBuild-stamp${cfgdir}") # cfgdir has leading slash
 endif()
