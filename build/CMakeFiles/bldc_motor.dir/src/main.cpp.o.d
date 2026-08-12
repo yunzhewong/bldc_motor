@@ -118,4 +118,26 @@ CMakeFiles/bldc_motor.dir/src/main.cpp.o: \
  /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/watchdog.h \
  /home/yunzhewong/Software/bldc_motor/src/usb.h \
  /usr/include/newlib/c++/13.2.1/cstdarg \
- /usr/include/newlib/c++/13.2.1/cstdint
+ /usr/include/newlib/c++/13.2.1/cstdint \
+ /home/yunzhewong/pico/pico-sdk/src/common/pico_stdlib_headers/include/pico/stdlib.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/include/hardware/gpio.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/sio.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/interp.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/pads_bank0.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/pads_bank0.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/io_bank0.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/io_bank0.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/include/hardware/irq.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/include/pico/platform/cpu_regs.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/m0plus.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/m0plus.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/nvic.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/scb.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/include/hardware/uart.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/uart.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/uart.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/dreq.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_resets/include/hardware/resets.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/resets.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/resets.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_stdio_uart/include/pico/stdio_uart.h
