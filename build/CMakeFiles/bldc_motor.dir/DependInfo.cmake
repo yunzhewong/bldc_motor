@@ -152,6 +152,7 @@ set(CMAKE_ASM_TARGET_INCLUDE_PATH
   "/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_xip_cache/include"
   "/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_adc/include"
   "/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_dma/include"
+  "/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pwm/include"
   )
 
 # The set of dependency files which are needed:

@@ -116,6 +116,10 @@ CMakeFiles/bldc_motor.dir/src/main.cpp.o: \
  /home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_watchdog/include/hardware/watchdog.h \
  /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/watchdog.h \
  /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/watchdog.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pwm/include/hardware/pwm.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/pwm.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/pwm.h \
+ /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/dreq.h \
  /home/yunzhewong/Software/bldc_motor/src/usb.h \
  /usr/include/newlib/c++/13.2.1/cstdarg \
  /usr/include/newlib/c++/13.2.1/cstdint \
@@ -136,7 +140,6 @@ CMakeFiles/bldc_motor.dir/src/main.cpp.o: \
  /home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_uart/include/hardware/uart.h \
  /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/uart.h \
  /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/uart.h \
- /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/dreq.h \
  /home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_resets/include/hardware/resets.h \
  /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/resets.h \
  /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/resets.h \

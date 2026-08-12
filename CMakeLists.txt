@@ -21,6 +21,7 @@ target_link_libraries(bldc_motor
     tinyusb_board    
     hardware_adc
     hardware_dma
+    hardware_pwm
     hardware_watchdog
 )
 

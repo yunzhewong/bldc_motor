@@ -5,14 +5,88 @@
 #include "tusb.h"
 #include "tusb_config.h"
 #include "hardware/watchdog.h"
+#include "hardware/pwm.h"
 #include "usb.h"
 #include "pico/stdlib.h"
 
 #define DIRECTION_PIN 0
 #define SPEED_PIN 1
 
+#define PWM_CYCLES 5000 // clock is 125Mhz, 5000cycles = 25Khz
+
 USBConnection usb_connection = USBConnection(0);
 USBConnection debug_connection = USBConnection(1);
+
+class Direction {
+    private:
+      int pin;
+
+    public:
+      Direction(int pin): pin(pin) {
+        gpio_init(this->pin);
+        gpio_set_dir(this->pin, GPIO_OUT);
+      }
+
+      void forward() {
+        gpio_put(this->pin, 0);
+      }
+
+      void reverse() {
+        gpio_put(this->pin, 1);
+      }
+};
+
+class Speed {
+    private:
+      int pin;
+      int slice;
+      int cycles;
+
+    public:
+      Speed(int pin, int cycles) {
+        this->pin = pin;
+        this->slice = pwm_gpio_to_slice_num(this->pin);
+        this->cycles = cycles;
+        gpio_set_function(this->pin, GPIO_FUNC_PWM);
+        pwm_set_clkdiv(this->slice, 1.0f);
+        pwm_set_wrap(this->slice, cycles - 1);
+        pwm_set_gpio_level(this->pin, 0);
+        pwm_set_enabled(this->slice, true);
+      }
+
+      void set_speed_counts(int count) {
+        if (count < 0) count = 0;
+        if (count > this->cycles) count = this->cycles;
+        pwm_set_gpio_level(this->pin, count);
+      }
+
+      void set_speed_percent(double percent) {
+        int counts = (int)(percent * this->cycles);
+        this->set_speed_counts(counts);
+      }
+};
+
+class BLDCMotor {
+  private:
+    Direction direction;
+    Speed speed;
+
+  public:
+    BLDCMotor(int direction_pin, int speed_pin, int cycles): direction(direction_pin), speed(speed_pin, cycles) {
+        this->direction.forward();
+        this->speed.set_speed_percent(1);
+    }
+
+    void set_velocity_percent(double percent) {
+        double magnitude = fabs(percent);
+        if (percent > 0) {
+            this->direction.forward();
+        } else {
+            this->direction.reverse();
+        }
+        this->speed.set_speed_percent(magnitude);
+    }
+};
 
 void update(uint8_t& read_reset) {
     tud_task();
@@ -32,38 +106,22 @@ int main() {
         update(read);
     }
 
-    gpio_init(DIRECTION_PIN);
-    gpio_init(SPEED_PIN);
-
-    gpio_set_dir(DIRECTION_PIN, GPIO_OUT);
-    gpio_set_dir(SPEED_PIN, GPIO_OUT);
-
 
     uint32_t count = 0; 
-
+    BLDCMotor motor = BLDCMotor(DIRECTION_PIN, SPEED_PIN, PWM_CYCLES);
     while (1) {
         update(read);
-        gpio_put(DIRECTION_PIN, 0);
         gpio_put(SPEED_PIN, 0);
 
-        // if (count < 500) {
-        //     gpio_put(DIRECTION_PIN, 0);
-        //     gpio_put(SPEED_PIN, 0);
-        // } else if (count < 1000) {
-        //     gpio_put(DIRECTION_PIN, 0);
-        //     gpio_put(SPEED_PIN, 1);
-        // } else if (count < 1500) {
-        //     gpio_put(DIRECTION_PIN, 1);
-        //     gpio_put(SPEED_PIN, 1);
-        // } else if (count < 2000) {
-        //     gpio_put(DIRECTION_PIN, 1);
-        //     gpio_put(SPEED_PIN, 0);
-        // } else {
-        //     count = 0;
-        // }
+        double velocity_percent = ((double)count - 2000) / 2000; 
+        usb_connection.print("%lf\n", velocity_percent);
+        motor.set_velocity_percent(0);
+        // motor.set_velocity_percent(velocity_percent);
+        
         count++;
+        if (count > 4000) {
+            count = 0;
+        }
         sleep_ms(1);
-
-
     }
 }

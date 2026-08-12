@@ -3071,6 +3071,7 @@ CMakeFiles/bldc_motor.dir/src/main.cpp.o: /home/yunzhewong/Software/bldc_motor/s
   /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/io_bank0.h \
   /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/m0plus.h \
   /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/pads_bank0.h \
+  /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/pwm.h \
   /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/resets.h \
   /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/sio.h \
   /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/timer.h \
@@ -3081,6 +3082,7 @@ CMakeFiles/bldc_motor.dir/src/main.cpp.o: /home/yunzhewong/Software/bldc_motor/s
   /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/m0plus.h \
   /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/nvic.h \
   /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/pads_bank0.h \
+  /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/pwm.h \
   /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/resets.h \
   /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/scb.h \
   /home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/sio.h \
@@ -3093,6 +3095,7 @@ CMakeFiles/bldc_motor.dir/src/main.cpp.o: /home/yunzhewong/Software/bldc_motor/s
   /home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_base/include/hardware/address_mapped.h \
   /home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_gpio/include/hardware/gpio.h \
   /home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_irq/include/hardware/irq.h \
+  /home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pwm/include/hardware/pwm.h \
   /home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_resets/include/hardware/resets.h \
   /home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync/include/hardware/sync.h \
   /home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_sync_spin_lock/include/hardware/sync/spin_lock.h \
@@ -3380,6 +3383,8 @@ CMakeFiles/bldc_motor.dir/src/usb_descriptors.c.o: /home/yunzhewong/Software/bld
 /usr/include/newlib/c++/13.2.1/debug/debug.h:
 
 /usr/include/newlib/c++/13.2.1/bits/cpp_type_traits.h:
+
+/home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_regs/include/hardware/regs/pwm.h:
 
 /home/yunzhewong/Software/bldc_motor/src/usb.h:
 
@@ -3821,7 +3826,11 @@ generated/pico_base/pico/version.h:
 
 /home/yunzhewong/pico/pico-sdk/src/common/pico_util/include/pico/util/queue.h:
 
+/home/yunzhewong/pico/pico-sdk/src/rp2_common/hardware_pwm/include/hardware/pwm.h:
+
 /home/yunzhewong/pico/pico-sdk/src/rp2_common/pico_printf/include/pico/printf.h:
+
+/home/yunzhewong/pico/pico-sdk/src/rp2040/hardware_structs/include/hardware/structs/pwm.h:
 
 /home/yunzhewong/pico/pico-sdk/src/rp2040/pico_platform/platform.c:
 
